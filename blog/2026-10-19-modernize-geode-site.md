@@ -1,5 +1,5 @@
 ---
-title: Welcome Docusaurus
+title: Apache Geode Website Modernization
 description: Modernizing Apache Geode Site.
 authors: harmoncoffee
 tags: []

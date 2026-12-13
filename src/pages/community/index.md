@@ -24,12 +24,20 @@ Read community publications, including:
 - [ASF Project Spotlight: Apache Geode](https://news.apache.org/foundation/entry/asf-project-spotlight-apache-geode)
 - [The Apache Software Foundation Announces Apache Geode 2.0](https://news.apache.org/foundation/entry/the-apache-software-foundation-announces-apache-geode-2-0)
 - [Apache Geode 2.0: Revival, Reinvention, and the Road Ahead](https://news.apache.org/foundation/entry/apache-geode-2-0-revival-reinvention-and-the-road-ahead)
+- [Apache Geode 2.0, Part II: Rebuilding a Distributed System for the Modern Java Era](https://news.apache.org/foundation/entry/apache-geode-2-0-part-ii-rebuilding-a-distributed-system-for-the-modern-java-era)
+- [Apache Geode 2.0, Part III: Lessons Learned and the Path Forward](https://news.apache.org/foundation/entry/apache-geode-2-0-part-iii-lessons-learned-and-the-path-forward)
+
+### Podcasts
+Listen to community interviews and discussions, including:
+
+- [PlusOne - Apache Software Foundation: Apache Geode with Jinwoo Hwang](https://plusone.apache.org/2026/07/20/apache-geode-with-jinwoo-hwang/)
 
 ### Videos
 Watch presentations and tutorials on the [official Apache Geode video playlist](https://www.youtube.com/playlist?list=PLU2OcwpQkYCyq-N_Ubq-7tc0vHPFIrPl_), including:
 
 - [Meet Apache Geode 2.0](https://youtu.be/-b3MdJq5oHE?si=iq9qTvqxjGz72QsO)
 - [Jakarta EE 10 Migration for Apache Geode 2.0](https://youtu.be/0_kF7RXwPnA?si=tdFePbr-uuDvMUJh)
+- [Apache Geode when we first open-sourced it](https://www.youtube.com/watch?v=O0_zN4b5-4c&t=3s)
 
 ## Mailing Lists {#mailing-lists}
 
@@ -74,10 +82,56 @@ Filing bug reports and offering fixes to the Apache Geode code are also excellen
 
 ### How to contribute
 
-- Find a big to fix by reviewing open issues in the [issue tracker](https://issues.apache.org/jira/projects/GEODE/issues)
+- Find a bug to fix by reviewing open issues in the [issue tracker](https://issues.apache.org/jira/projects/GEODE/issues)
 - Check [current pull requests](https://github.com/apache/geode/pulls) and help review them
 - Review documentation on [the Geode wiki](https://cwiki.apache.org/confluence/display/GEODE/) and update it
 - Propose changes to the [Geode project website](https://github.com/apache/geode-site)
+
+### Contributor Guides
+
+- [Contributing to Apache Geode](pathname:///pdf/Contributing_to_Apache_Geode.pdf)
+  <details>
+    <summary>Preview Contributing to Apache Geode pdf</summary>
+    <iframe
+      src="/pdf/Contributing_to_Apache_Geode.pdf#page=1&view=Fit&navpanes=0&toolbar=0"
+      width="100%"
+      height="600px"
+      style={{ border: '1px solid #e0e0e0', borderRadius: '8px', marginTop: '10px' }}
+    />
+  </details>
+
+- [Building and Running Geode from Source](pathname:///pdf/Building_and_Running_Geode_from_Source_public.pdf)
+  <details>
+    <summary>Preview Building and Running Geode from Source pdf</summary>
+    <iframe
+      src="/pdf/Building_and_Running_Geode_from_Source_public.pdf#page=1&view=Fit&navpanes=0&toolbar=0"
+      width="100%"
+      height="600px"
+      style={{ border: '1px solid #e0e0e0', borderRadius: '8px', marginTop: '10px' }}
+    />
+  </details>
+
+- [Geode Developer Workflow and Code Contributions](pathname:///pdf/Geode_Developer_Workflow_and_Code_Contributions.pdf)
+  <details>
+    <summary>Preview Geode Developer Workflow and Code Contributions pdf</summary>
+    <iframe
+      src="/pdf/Geode_Developer_Workflow_and_Code_Contributions.pdf#page=1&view=Fit&navpanes=0&toolbar=0"
+      width="100%"
+      height="600px"
+      style={{ border: '1px solid #e0e0e0', borderRadius: '8px', marginTop: '10px' }}
+    />
+  </details>
+
+- [Writing Tests for Apache Geode](pathname:///pdf/Writing_Tests_for_Apache_Geode.pdf)
+  <details>
+    <summary>Preview Writing Tests for Apache Geode pdf</summary>
+    <iframe
+      src="/pdf/Writing_Tests_for_Apache_Geode.pdf#page=1&view=Fit&navpanes=0&toolbar=0"
+      width="100%"
+      height="600px"
+      style={{ border: '1px solid #e0e0e0', borderRadius: '8px', marginTop: '10px' }}
+    />
+  </details>
 
 For complete contribution instructions, see [How to Contribute](https://cwiki.apache.org/confluence/display/GEODE/How+to+Contribute) in the Geode wiki.
 
