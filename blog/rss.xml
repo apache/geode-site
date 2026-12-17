@@ -4,12 +4,30 @@
         <title>Apache Geode Blog</title>
         <link>https://geode.apache.org/blog</link>
         <description>Apache Geode Blog</description>
-        <lastBuildDate>Mon, 19 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <item>
-            <title><![CDATA[Welcome Docusaurus]]></title>
+            <title><![CDATA[Community Updates]]></title>
+            <link>https://geode.apache.org/blog/2026/12/13/community-updates</link>
+            <guid>https://geode.apache.org/blog/2026/12/13/community-updates</guid>
+            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Leadership Roles within Apache Geode]]></description>
+            <content:encoded><![CDATA[<p>Hello Apache Geode Community!</p>
+<p>I wanted to provide an update to some leadership updates in the team.</p>
+<p>Please welcome our community members and the roles they have accepted:</p>
+<ul>
+<li class="">Patrick Harmon - Documentation and Website Lead</li>
+<li class="">Yao Pian - Security Response Engineer</li>
+<li class="">Kaajal Nanavati - CI &amp; Build Infrastructure Lead</li>
+<li class="">Subham Jain - Pull Request Triage Lead</li>
+<li class="">Ashok Bhojane - User Community Lead</li>
+<li class="">Ventsislav Marinov - Security Team Lead</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Apache Geode Website Modernization]]></title>
             <link>https://geode.apache.org/blog/2026/10/19/modernize-geode-site</link>
             <guid>https://geode.apache.org/blog/2026/10/19/modernize-geode-site</guid>
             <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
